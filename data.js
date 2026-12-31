@@ -12,10 +12,14 @@ const worlds = [
 
 // ===== OC 名冊（新增角色：複製一行，改內容；篩選按鈕會自動產生） =====
 const ocs = [
-  { name: "角色 A", image: "images/oc-a.jpg", world: "遙天", gender: "女", race: "人類" },
-  { name: "角色 B", image: "images/oc-b.jpg", world: "遙天", gender: "男", race: "精靈" },
-  { name: "角色 C", image: "images/oc-c.jpg", world: "永夜", gender: "男", race: "獸人" },
-  { name: "角色 D", image: "images/oc-d.jpg", world: "喪鐘", gender: "女", race: "人類" },
+  { name: "千翎", image: "images/oc-a.jpg", world: "遙天", gender: "女", race: "亞人" },
+  { name: "燿逐", image: "images/oc-b.jpg", world: "遙天", gender: "男", race: "亞人" },
+  { name: "千華", image: "images/oc-c.jpg", world: "遙天", gender: "男", race: "亞人" },
+  { name: "瑤英", image: "images/oc-d.jpg", world: "遙天", gender: "女", race: "人類" },
+  { name: "摩里西奧", image: "images/oc-c.jpg", world: "永夜", gender: "男", race: "龍人" },
+  { name: "奧蘿爾", image: "images/oc-d.jpg", world: "永夜", gender: "女", race: "龍人" },
+  { name: "克雷格", image: "images/oc-d.jpg", world: "喪鐘", gender: "男", race: "人類" },
+  { name: "希亞拉", image: "images/oc-d.jpg", world: "喪鐘", gender: "女", race: "精靈" },
 ];
 
 // ===== 篩選分類（左邊是上面的欄位名稱，右邊是畫面顯示的文字） =====
