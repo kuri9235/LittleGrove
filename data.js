@@ -8,6 +8,8 @@ const worlds = [
   { name: "遙天", intro: "終有一天，我們將跨越雲端，觸碰那遙不可及的天空。", image: "images/world1.jpg", url: "https://kurikasuga.wixsite.com/faraway" },
   { name: "永夜", intro: "Enternal Night", image: "images/world2.jpg", url: "https://example.com/world-2" },
   { name: "喪鐘", intro: "When the Bell Tolls", image: "images/world3.jpg", url: "https://example.com/world-3" },
+  { name: "金色時光", intro: "溫暖而青春的，我們的金色時光。", image: "images/world4.jpg", url: "https://example.com/world-2" },
+  { name: "企劃", intro: "專為噗浪企劃而生的角色。", image: "images/others.jpg", url: "" },
 ];
 
 // ===== OC 名冊（新增角色：複製一行，改內容；篩選按鈕會自動產生） =====
@@ -20,6 +22,13 @@ const ocs = [
   { name: "奧蘿爾", image: "images/oc-d.jpg", world: "永夜", gender: "女", race: "龍人" },
   { name: "克雷格", image: "images/oc-d.jpg", world: "喪鐘", gender: "男", race: "人類" },
   { name: "希亞拉", image: "images/oc-d.jpg", world: "喪鐘", gender: "女", race: "精靈" },
+  { name: "裴洛", image: "images/oc-d.jpg", world: "金色時光", gender: "男", race: "人類" },
+  { name: "莫莉", image: "images/oc-d.jpg", world: "金色時光", gender: "女", race: "人類" },
+  { name: "伊凡", image: "images/oc-d.jpg", world: "企劃", gender: "男", race: "人類" },
+  { name: "菲莉西亞", image: "images/oc-d.jpg", world: "企劃", gender: "女", race: "人類" },
+  { name: "柯林", image: "images/oc-d.jpg", world: "企劃", gender: "男", race: "亞人" },
+  { name: "西西莉亞", image: "images/oc-d.jpg", world: "企劃", gender: "女", race: "人類" },
+  { name: "米絲蒂", image: "images/oc-d.jpg", world: "企劃", gender: "女", race: "人魚" },
 ];
 
 // ===== 篩選分類（左邊是上面的欄位名稱，右邊是畫面顯示的文字） =====
