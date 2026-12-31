@@ -6,8 +6,8 @@
 // ===== 世界觀 =====
 const worlds = [
   { name: "遙天", intro: "終有一日，我們將跨越雲端，觸碰那遙不可及的天空。", image: "images/world1.jpg", url: "https://kurikasuga.wixsite.com/faraway" },
-  { name: "永夜", intro: "Enternal Night", image: "images/world2.jpg", url: "https://example.com/world-2" },
-  { name: "喪鐘", intro: "When the Bell Tolls", image: "images/world3.jpg", url: "https://example.com/world-3" },
+  { name: "永夜", intro: "Enternal Night", image: "images/world2.jpg", url: "" },
+  { name: "喪鐘", intro: "When the Bell Tolls", image: "images/world3.jpg", url: "" },
   { name: "金色時光", intro: "溫暖而青春的，我們的金色時光。", image: "images/world4.jpg", url: "https://sites.google.com/view/wnbsd/full-page-embed" },
   { name: "企劃", intro: "放置為噗浪企劃而生的角色，世界觀非我原創。", image: "images/others.jpg", url: "" },
 ];
