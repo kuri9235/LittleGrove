@@ -14,7 +14,7 @@ h2 { color: var(--green); font-size: 30px; }
 /* ===== 3. 上方選單與頁尾 ===== */
 header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 6%; background: var(--brown); color: var(--cream); }
 .logo { font-size: 24px; }
-nav a { display: inline-block; padding: 10px 16px; color: var(--cream); text-decoration: none; border-radius: 99px; }
+nav a { display: inline-block; padding: 10px 5px; color: var(--cream); text-decoration: none; border-radius: 99px; }
 nav a:hover { background: var(--green); }
 footer { padding: 24px; text-align: center; background: var(--green); color: white; }
 
@@ -56,3 +56,19 @@ button[aria-pressed="true"] { background: var(--green); border-color: var(--gree
 }
 .about-text { flex: 1 1 240px; }
 .about-text h2 { margin-top: 0; }
+
+/* ===== 8. 選單固定在上方 ===== */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;               /* 讓選單蓋在圖片和卡片上面 */
+}
+html { scroll-padding-top: 90px; }  /* 點選單跳轉時，標題不會被蓋住 */
+
+/* 手機版：選單通常會變成兩排，預留高一點 */
+@media (max-width: 600px) {
+  header { padding: 8px 4%; gap: 4px; }
+  .logo { font-size: 20px; }
+  nav a { padding: 8px 10px; }
+  html { scroll-padding-top: 120px; }
+}
