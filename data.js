@@ -9,7 +9,7 @@ const worlds = [
   { name: "永夜", intro: "Enternal Night", image: "images/world2.jpg", url: "https://example.com/world-2" },
   { name: "喪鐘", intro: "When the Bell Tolls", image: "images/world3.jpg", url: "https://example.com/world-3" },
   { name: "金色時光", intro: "溫暖而青春的，我們的金色時光。", image: "images/world4.jpg", url: "https://example.com/world-2" },
-  { name: "企劃", intro: "專為噗浪企劃而生的角色。", image: "images/others.jpg", url: "" },
+  { name: "企劃", intro: "專為噗浪企劃而生的角色，世界觀非我原創。", image: "images/others.jpg", url: "" },
 ];
 
 // ===== OC 名冊（新增角色：複製一行，改內容；篩選按鈕會自動產生） =====
