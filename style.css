@@ -1,0 +1,46 @@
+/* ===== 1. 顏色（想換色改這裡） ===== */
+:root {
+  --brown: #6b4226; --text: #4a2e1a; --cream: #fbf3e4; --card: #fffdf7;
+  --green: #4f6b3a; --moss: #e3ead0; --orange: #a94f16; --sand: #f6e0c4; --line: #e4cfae;
+}
+
+/* ===== 2. 基本設定 ===== */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--cream); color: var(--text); font-family: Huninn, "Noto Sans TC", sans-serif; line-height: 1.7; }
+img { display: block; width: 100%; object-fit: cover; }
+h2 { color: var(--green); font-size: 30px; }
+
+/* ===== 3. 上方選單與頁尾 ===== */
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 6%; background: var(--brown); color: var(--cream); }
+.logo { font-size: 24px; }
+nav a { display: inline-block; padding: 10px 16px; color: var(--cream); text-decoration: none; border-radius: 99px; }
+nav a:hover { background: var(--green); }
+footer { padding: 24px; text-align: center; background: var(--green); color: white; }
+
+/* ===== 4. 版面與歡迎區 ===== */
+main { max-width: 1080px; margin: auto; padding: 40px 24px; }
+section { margin-bottom: 56px; }
+.hero { display: flex; flex-wrap: wrap; gap: 32px; align-items: center; padding: 40px; background: var(--moss); border-radius: 40px; }
+.hero > div { flex: 1 1 260px; }
+h1 { font-size: clamp(30px, 6vw, 44px); line-height: 1.4; margin: 0; }
+.button { display: inline-block; padding: 12px 26px; background: var(--orange); color: white; border-radius: 99px; text-decoration: none; }
+.forest { display: flex; justify-content: center; align-items: flex-end; gap: 12px; }
+.forest i { width: 70px; height: 110px; border-radius: 50% 50% 45% 45%; background: #7c9a55; border-bottom: 24px solid var(--brown); }
+.forest i:nth-child(2) { width: 110px; height: 170px; background: var(--green); }
+.forest i:nth-child(3) { background: #d9782d; height: 95px; }
+.about { padding: 8px 32px 24px; background: var(--sand); border-radius: 32px; }
+
+/* ===== 5. 卡片（世界觀、OC 共用） ===== */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px; }
+.oc-grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.card { padding: 16px; background: var(--card); border: 3px solid var(--line); border-radius: 28px; }
+.card[hidden] { display: none; }
+.card img { border-radius: 18px; background: var(--moss); aspect-ratio: 16 / 10; }
+.oc-grid img { aspect-ratio: 3 / 4; }
+
+/* ===== 6. 標籤與篩選按鈕 ===== */
+.tags, .filter-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+.tags span { padding: 2px 12px; background: var(--sand); border-radius: 99px; font-size: 14px; }
+button { min-height: 44px; padding: 6px 18px; font: inherit; color: var(--text); background: var(--card); border: 2px solid var(--line); border-radius: 99px; cursor: pointer; }
+button[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: white; }

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>森林小屋</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== 上方選單 ===== -->
+  <header>
+    <span class="logo">森林小屋</span>
+    <nav>
+      <a href="#home">首頁</a><a href="#worlds">世界觀</a><a href="#ocs">OC 名冊</a><a href="#about">關於我</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== 首頁歡迎區 ===== -->
+    <section id="home" class="hero">
+      <div>
+        <h1>歡迎來到我的<br>森林小屋</h1>
+        <p>我是 [你的名字]，在這裡收藏原創世界觀與角色。泡杯熱可可，慢慢逛吧。</p>
+        <a class="button" href="#worlds">探索我的世界觀</a>
+      </div>
+      <div class="forest" aria-hidden="true"><i></i><i></i><i></i></div>
+    </section>
+
+    <!-- ===== 世界觀（內容在 data.js） ===== -->
+    <section id="worlds">
+      <h2>世界觀</h2>
+      <div class="grid" id="world-list"></div>
+    </section>
+
+    <!-- ===== OC 名冊（內容在 data.js） ===== -->
+    <section id="ocs">
+      <h2>OC 名冊</h2>
+      <div id="filters"></div>
+      <p id="count" aria-live="polite"></p>
+      <div class="grid oc-grid" id="oc-list"></div>
+    </section>
+
+    <!-- ===== 關於我 ===== -->
+    <section id="about" class="about">
+      <h2>關於我</h2>
+      <p>[自我介紹：你喜歡什麼、正在創作什麼、如何聯絡你]</p>
+    </section>
+  </main>
+
+  <footer>森林小屋・謝謝你來玩</footer>
+
+  <!-- 順序不能顛倒：先讀資料，再讀功能 -->
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
