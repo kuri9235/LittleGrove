@@ -44,3 +44,15 @@ h1 { font-size: clamp(30px, 6vw, 44px); line-height: 1.4; margin: 0; }
 .tags span { padding: 2px 12px; background: var(--sand); border-radius: 99px; font-size: 14px; }
 button { min-height: 44px; padding: 6px 18px; font: inherit; color: var(--text); background: var(--card); border: 2px solid var(--line); border-radius: 99px; cursor: pointer; }
 button[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: white; }
+
+/* ===== 7. 關於我：大頭貼 ===== */
+.about { display: flex; flex-wrap: wrap; align-items: center; gap: 32px; padding: 32px; }
+.about .avatar {
+  width: 160px;          /* 想放大或縮小改這裡 */
+  height: 160px;
+  border-radius: 50%;    /* 改成 24px 就是圓角方形 */
+  border: 4px solid var(--card);
+  background: var(--moss);
+}
+.about-text { flex: 1 1 240px; }
+.about-text h2 { margin-top: 0; }
