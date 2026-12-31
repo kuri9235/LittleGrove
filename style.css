@@ -12,9 +12,9 @@ img { display: block; width: 100%; object-fit: cover; }
 h2 { color: var(--green); font-size: 30px; }
 
 /* ===== 3. 上方選單與頁尾 ===== */
-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 6%; background: var(--brown); color: var(--cream); }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 5px 6%; background: var(--brown); color: var(--cream); }
 .logo { font-size: 24px; }
-nav a { display: inline-block; padding: 10px 5px; color: var(--cream); text-decoration: none; border-radius: 99px; }
+nav a { display: inline-block; padding: 10px 16px; color: var(--cream); text-decoration: none; border-radius: 99px; }
 nav a:hover { background: var(--green); }
 footer { padding: 24px; text-align: center; background: var(--green); color: white; }
 
