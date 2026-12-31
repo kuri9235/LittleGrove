@@ -14,7 +14,7 @@ const worlds = [
 const ocs = [
   { name: "角色 A", image: "images/oc-a.jpg", world: "遙天", gender: "女", race: "人類" },
   { name: "角色 B", image: "images/oc-b.jpg", world: "遙天", gender: "男", race: "精靈" },
-  { name: "角色 C", image: "images/oc-c.jpg", world: "永夜", gender: "無性別", race: "獸人" },
+  { name: "角色 C", image: "images/oc-c.jpg", world: "永夜", gender: "男", race: "獸人" },
   { name: "角色 D", image: "images/oc-d.jpg", world: "喪鐘", gender: "女", race: "人類" },
 ];
 
