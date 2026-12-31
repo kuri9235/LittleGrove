@@ -5,9 +5,9 @@
 
 // ===== 世界觀 =====
 const worlds = [
-  { name: "世界觀一", intro: "一句話介紹這個世界。", image: "images/world1.jpg", url: "https://example.com/world-1" },
-  { name: "世界觀二", intro: "一句話介紹這個世界。", image: "images/world2.jpg", url: "https://example.com/world-2" },
-  { name: "世界觀三", intro: "一句話介紹這個世界。", image: "images/world3.jpg", url: "https://example.com/world-3" },
+  { name: "遙天", intro: "終有一天，我們將跨越雲端，觸碰那遙不可及的天空。", image: "images/world1.jpg", url: "https://kurikasuga.wixsite.com/faraway" },
+  { name: "永夜", intro: "Enternal Night", image: "images/world2.jpg", url: "https://example.com/world-2" },
+  { name: "喪鐘", intro: "When the Bell Tolls", image: "images/world3.jpg", url: "https://example.com/world-3" },
 ];
 
 // ===== OC 名冊（新增角色：複製一行，改內容；篩選按鈕會自動產生） =====
