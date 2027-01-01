@@ -57,3 +57,14 @@ Object.entries(filterGroups).forEach(([key, label]) => {
 });
 
 applyFilters();
+
+// ===== 5. 時間軸：依日期算出每段間距（事件要由早到晚排列） =====
+const events = [...document.querySelectorAll(".timeline li")];
+const toMonths = li => {
+  const [year, month] = li.querySelector("time").dateTime.split("-").map(Number);
+  return year * 12 + month;
+};
+events.forEach((li, i) => {
+  const next = events[i + 1];
+  li.style.setProperty("--gap", next ? toMonths(next) - toMonths(li) : 0);
+});
