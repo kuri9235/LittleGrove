@@ -67,19 +67,36 @@ main { max-width: 1080px; margin: auto; padding: 40px 24px; }
 section { margin-bottom: 56px; }
 footer { padding: 12px; text-align: center; background: var(--green); color: white; }
 
-/* 虛線縫邊（歡迎區、關於我共用） */
-.hero, .about {
-  border-radius: 14px;
-  outline: 2px dashed rgba(107, 66, 38, .45);
-  outline-offset: -10px;
+/* ===== 4. 歡迎區（牛皮紙內頁） ===== */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 32px;
+  padding: 48px 32px 40px 64px;      /* 左邊留給活頁孔 */
+  border-radius: 6px;
+  background:
+    radial-gradient(circle at 28px 16px, #D2BD9E 7px, transparent 8px) 0 0 / 100% 40px repeat-y,   /* 活頁孔 */
+    repeating-linear-gradient(transparent 0 31px, rgba(107, 66, 38, .18) 31px 32px),               /* 橫線 */
+    #E9DBC8;                                                                                       /* 牛皮紙色 */
+  box-shadow: 3px 5px 14px rgba(74, 46, 26, .22);
 }
-
-/* ===== 4. 歡迎區 ===== */
-.hero { display: flex; flex-wrap: wrap; gap: 32px; align-items: center; padding: 40px; background: var(--moss); }
 .hero > div { flex: 1 1 260px; }
 h1 { margin: 0; font-size: clamp(30px, 6vw, 44px); line-height: 1.4; }
-.button { display: inline-block; padding: 12px 26px; background: var(--orange); color: white; border-radius: 99px; text-decoration: none; }
-.cabin { flex: 1 1 240px; max-width: 420px; height: auto; margin: 0 auto; }   /* 小木屋大小 */
+
+/* 小木屋：貼上去的照片 */
+.cabin {
+  flex: 1 1 240px;
+  max-width: 400px;                  /* 小木屋大小 */
+  height: auto;
+  margin: 0 auto;
+  padding: 14px 14px 14px;
+  background: var(--moss);
+  border: 8px solid white;
+  box-shadow: 2px 4px 10px rgba(74, 46, 26, .25);
+  transform: rotate(3deg);
+  aspect-ratio: 4 / 3;
+}
 
 /* ===== 5. 世界觀與角色卡片 ===== */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px; }
@@ -132,6 +149,9 @@ button[aria-pressed="true"] { background: var(--green); border-color: var(--gree
   gap: 32px;
   padding: 32px 130px 32px 32px;   /* 右邊留給幸運草 */
   background: var(--sand);
+  border-radius: 14px;
+  outline: 2px dashed rgba(107, 66, 38, .45);   /* 虛線縫邊 */
+  outline-offset: -10px;
 }
 .about .avatar {
   width: 160px;          /* 想放大或縮小改這裡 */
@@ -156,7 +176,7 @@ button[aria-pressed="true"] { background: var(--green); border-color: var(--gree
   filter: drop-shadow(2px 3px 3px rgba(74, 46, 26, .3));
 }
 
-/* ===== 8. 手機版 ===== */
+/* ===== 8. 手機版（一定要放在最後） ===== */
 @media (max-width: 600px) {
   html { scroll-padding-top: 120px; }
   header { padding: 8px 4%; gap: 4px; }
