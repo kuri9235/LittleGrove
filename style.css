@@ -16,7 +16,7 @@ header { display: flex; flex-wrap: wrap; justify-content: space-between; align-i
 .logo { font-size: 24px; }
 nav a { display: inline-block; padding: 10px 16px; color: var(--cream); text-decoration: none; border-radius: 99px; }
 nav a:hover { background: var(--green); }
-footer { padding: 24px; text-align: center; background: var(--green); color: white; }
+footer { padding: 12px; text-align: center; background: var(--green); color: white; }
 
 /* ===== 4. 版面與歡迎區 ===== */
 main { max-width: 1080px; margin: auto; padding: 40px 24px; }
