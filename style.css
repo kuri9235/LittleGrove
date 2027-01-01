@@ -69,3 +69,49 @@ html { scroll-padding-top: 90px; }  /* 點選單跳轉時，標題不會被蓋�
   nav a { padding: 8px 10px; }
   html { scroll-padding-top: 120px; }
 }
+
+/* ===== 9. 手帳風 ===== */
+/* 紙張：米白底＋淡棕細格 */
+body {
+  background-color: #fbf6ea;
+  background-image:
+    linear-gradient(rgba(107, 66, 38, .09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(107, 66, 38, .09) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* 卡片：像貼上去的拍立得 */
+.card {
+  position: relative;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  box-shadow: 2px 4px 10px rgba(74, 46, 26, .15);
+}
+.card img { border-radius: 2px; }
+
+/* 卡片上方的紙膠帶 */
+.card::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  width: 80px;
+  height: 22px;
+  background: rgba(124, 154, 85, .55);
+  transform: translateX(-50%) rotate(-3deg);
+}
+.card:nth-child(even)::before { background: rgba(217, 120, 45, .45); transform: translateX(-50%) rotate(4deg); }
+
+/* 歡迎區、關於我：虛線縫邊 */
+.hero, .about {
+  border-radius: 14px;
+  outline: 2px dashed rgba(107, 66, 38, .45);
+  outline-offset: -10px;
+}
+
+/* 標題：螢光筆底線 */
+h2 {
+  display: table;
+  padding: 0 8px;
+  background: linear-gradient(transparent 60%, var(--sand) 60%);
+}
