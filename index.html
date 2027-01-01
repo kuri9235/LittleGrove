@@ -24,7 +24,31 @@
         <p>收藏原創世界觀與角色。</p>
         <a class="button" href="#worlds">往下探索</a>
       </div>
-      <div class="forest" aria-hidden="true"><i></i><i></i><i></i></div>
+      <!-- 小木屋插圖（fill 是顏色，可自行修改） -->
+      <svg class="cabin" viewBox="0 0 320 260" aria-hidden="true">
+        <!-- 後方的樹 -->
+        <path d="M48 60 L88 190 H8 Z" fill="#4f6b3a"/>
+        <path d="M282 88 L314 200 H250 Z" fill="#7c9a55"/>
+        <!-- 草地 -->
+        <ellipse cx="160" cy="232" rx="155" ry="20" fill="#a8bd7e"/>
+        <!-- 煙囪與煙 -->
+        <rect x="205" y="55" width="28" height="60" rx="4" fill="#a94f16"/>
+        <circle cx="222" cy="40" r="10" fill="#fffdf7"/><circle cx="238" cy="22" r="14" fill="#fffdf7"/>
+        <!-- 牆面與木紋 -->
+        <rect x="70" y="118" width="180" height="112" rx="6" fill="#b9824f"/>
+        <path d="M70 146H250 M70 174H250 M70 202H250" stroke="#93613a" stroke-width="3"/>
+        <!-- 屋頂 -->
+        <path d="M48 130 L160 45 L272 130 Z" fill="#6b4226" stroke="#6b4226" stroke-width="12" stroke-linejoin="round"/>
+        <circle cx="160" cy="100" r="14" fill="#ffd98a"/>
+        <!-- 門 -->
+        <path d="M138 230 V180 Q160 152 182 180 V230 Z" fill="#6b4226"/>
+        <circle cx="173" cy="200" r="4" fill="#ffd98a"/>
+        <!-- 窗戶 -->
+        <g fill="#ffd98a" stroke="#fffdf7" stroke-width="4">
+          <rect x="88" y="158" width="34" height="34" rx="6"/><rect x="198" y="158" width="34" height="34" rx="6"/>
+        </g>
+        <path d="M105 158V192 M88 175H122 M215 158V192 M198 175H232" stroke="#fffdf7" stroke-width="3"/>
+      </svg>
     </section>
 
     <!-- ===== 世界觀（內容在 data.js） ===== -->
