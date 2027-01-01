@@ -115,3 +115,9 @@ h2 {
   padding: 0 8px;
   background: linear-gradient(transparent 60%, var(--sand) 60%);
 }
+
+/* ===== 10. 角色照片外框 ===== */
+.oc-grid img {
+  background: white;
+  outline: 1px solid #f1e2c6;
+}
