@@ -25,10 +25,7 @@ section { margin-bottom: 56px; }
 .hero > div { flex: 1 1 260px; }
 h1 { font-size: clamp(30px, 6vw, 44px); line-height: 1.4; margin: 0; }
 .button { display: inline-block; padding: 12px 26px; background: var(--orange); color: white; border-radius: 99px; text-decoration: none; }
-.forest { display: flex; justify-content: center; align-items: flex-end; gap: 12px; }
-.forest i { width: 70px; height: 110px; border-radius: 50% 50% 45% 45%; background: #7c9a55; border-bottom: 24px solid var(--brown); }
-.forest i:nth-child(2) { width: 110px; height: 170px; background: var(--green); }
-.forest i:nth-child(3) { background: #d9782d; height: 95px; }
+.cabin { flex: 1 1 240px; max-width: 420px; height: auto; margin: 0 auto; }   /* 小木屋大小 */
 .about { padding: 8px 32px 24px; background: var(--sand); border-radius: 32px; }
 
 /* ===== 5. 卡片（世界觀、OC 共用） ===== */
