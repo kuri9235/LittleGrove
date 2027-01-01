@@ -67,7 +67,7 @@ main { max-width: 1080px; margin: auto; padding: 40px 24px; }
 section { margin-bottom: 56px; }
 footer { padding: 12px; text-align: center; background: var(--green); color: white; }
 
-/* ===== 4. 歡迎區（牛皮紙內頁） ===== */
+/* ===== 4. 歡迎區（筆記紙內頁） ===== */
 .hero {
   display: flex;
   flex-wrap: wrap;
@@ -78,7 +78,7 @@ footer { padding: 12px; text-align: center; background: var(--green); color: whi
   background:
     radial-gradient(circle at 28px 16px, #D2BD9E 7px, transparent 8px) 0 0 / 100% 40px repeat-y,   /* 活頁孔 */
     repeating-linear-gradient(transparent 0 31px, rgba(107, 66, 38, .18) 31px 32px),               /* 橫線 */
-    #E9DBC8;                                                                                       /* 牛皮紙色 */
+    #ffffff;                                                                                       /* 紙色 */
   box-shadow: 3px 5px 14px rgba(74, 46, 26, .22);
 }
 .hero > div { flex: 1 1 260px; }
