@@ -5,12 +5,14 @@ function make(tag, props = {}, ...children) {
   return el;
 }
 
-// ===== 1. 產生世界觀卡片（點圖片開新分頁） =====
+// ===== 1. 產生世界觀卡片（有網址：點圖片開新分頁；沒網址：只顯示圖片） =====
 worlds.forEach(w => {
-  const link = make("a", { href: w.url, target: "_blank", rel: "noopener" },
-    make("img", { src: w.image, alt: `前往${w.name}網站` }));
+  const img = make("img", { src: w.image, alt: w.url ? `前往${w.name}網站` : w.name });
+  const picture = w.url
+    ? make("a", { href: w.url, target: "_blank", rel: "noopener" }, img)
+    : img;
   document.querySelector("#world-list").append(
-    make("article", { className: "card" }, link, make("h3", { textContent: w.name }), make("p", { textContent: w.intro })));
+    make("article", { className: "card" }, picture, make("h3", { textContent: w.name }), make("p", { textContent: w.intro })));
 });
 
 // ===== 2. 產生 OC 卡片 =====
